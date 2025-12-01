@@ -1,0 +1,5 @@
+Model,Training_Time_sec,Accuracy,Precision,Recall,F1_Score
+KNN,0.0,0.7616,0.7356,0.6957,0.7096
+Naive_Bayes,0.01,0.5263,0.51,0.5328,0.5003
+SVM,11.51,0.8048,0.8065,0.739,0.7644
+Random_Forest,21.35,0.7702,0.8083,0.6788,0.7178

@@ -1,0 +1,21 @@
+                      precision    recall  f1-score   support
+
+               Aphid     0.9730    0.9550    0.9640       756
+          Black Rust     0.7383    0.2093    0.3261       755
+               Blast     0.9694    0.9604    0.9649       758
+          Brown Rust     0.7675    0.8903    0.8244       775
+Fusarium Head Blight     0.9789    0.9776    0.9782       758
+       Healthy Wheat     0.5590    0.9419    0.7016       774
+         Leaf Blight     0.7363    0.8758    0.8000       749
+              Mildew     0.9865    0.9696    0.9780       756
+                Mite     0.9668    0.8814    0.9221       759
+            Septoria     0.9248    0.9465    0.9356       767
+                Smut     0.9692    0.9882    0.9786       763
+            Stem fly     0.9960    0.9960    0.9960       754
+            Tan spot     0.7881    0.6588    0.7177       762
+         Yellow Rust     0.9691    0.8925    0.9292       772
+
+            accuracy                         0.8677     10658
+           macro avg     0.8802    0.8674    0.8583     10658
+        weighted avg     0.8798    0.8677    0.8583     10658
+1

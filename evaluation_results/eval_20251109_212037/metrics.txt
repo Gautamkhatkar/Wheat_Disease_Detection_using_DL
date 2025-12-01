@@ -1,0 +1,29 @@
+MODEL EVALUATION RESULTS
+=========================
+
+Accuracy  : 0.6122
+Precision : 0.7580
+Recall    : 0.6122
+F1 Score  : 0.6358
+
+Classification Report:
+                      precision    recall  f1-score   support
+
+               Aphid       0.86      0.61      0.71       192
+          Black Rust       0.45      0.31      0.37       234
+               Blast       0.48      0.72      0.58       123
+          Brown Rust       0.98      0.35      0.52       775
+Fusarium Head Blight       0.78      0.93      0.85       254
+       Healthy Wheat       0.86      0.54      0.67       727
+         Leaf Blight       0.22      0.18      0.20       169
+              Mildew       0.78      0.68      0.73       216
+                Mite       0.56      0.70      0.63       159
+            Septoria       0.68      0.81      0.74       286
+                Smut       0.72      0.97      0.83       262
+            Stem fly       0.71      0.43      0.53        47
+            Tan spot       0.15      0.91      0.26       151
+         Yellow Rust       0.88      0.75      0.81       595
+
+            accuracy                           0.61      4190
+           macro avg       0.65      0.64      0.60      4190
+        weighted avg       0.76      0.61      0.64      4190
